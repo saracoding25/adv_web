@@ -1,0 +1,106 @@
+body {
+
+    /* first lesson*/
+    font-family: Arial, sans-serif;
+    background-color: #1c788d;
+}
+
+header {
+    /* first lesson*/
+    background-color: brown;
+}
+
+nav {
+    /* first lesson*/
+    background-color: aquamarine;
+}
+
+#intro {
+    /* first lesson*/
+    background-color: lightpink;
+}
+
+.main-section-content h2 {
+    /* first lesson*/
+    background-color: darkkhaki;
+}
+
+#bestsellers,
+footer {
+    /* first lesson*/
+    background-color: lightyellow;
+}
+
+header,
+nav,
+#intro,
+#main-section,
+#bestsellers,
+footer {
+    /* first lesson*/
+    border: 1px solid black;
+}
+
+header,
+nav,
+#main-section {
+    /* first lesson*/
+    border-radius: 10px;
+}
+
+header h1 {
+    /* first lesson*/
+    color: white;
+    text-align: center;
+        font-style: italic;
+
+    p {
+        
+        /* first lesson*/
+        color: #0f1314de;
+        background-color: #179bdd;
+    }
+}
+
+h2,
+p {
+    /* first lesson*/
+    color: #eae9e2e8;
+    text-align: center;
+        font-style: italic;
+        background-color: #bfdd17;
+}
+
+table,
+th,
+td {
+    /* first lesson*/
+    border: 1px solid black;
+}
+
+tr:last-child {
+    /* first lesson*/
+    color: red;
+}
+
+span {
+    /* first lesson*/
+    color: blue;
+}
+
+footer p:first-child span {
+    /* first lesson*/
+    color: red;
+}
+
+.teacher-info {
+    /* first lesson*/
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+button {
+    /*first lesson*/
+    background-color: red;
+    color: white;
+}
